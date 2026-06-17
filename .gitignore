@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# the persistent Chrome profile — holds YOUR Google login, never commit it
+.profile/
+*.profile/
+
+# generated output + debug artifacts
+output/
+debug/
+*.m4a
+*.mp3
+*.wav
+
+# local config + secrets
+.env
+.env.local
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.log

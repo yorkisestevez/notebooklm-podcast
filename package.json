@@ -1,0 +1,32 @@
+{
+  "name": "notebooklm-podcast",
+  "version": "1.0.0",
+  "description": "Turn any set of links into a NotebookLM Audio Overview (a two-host podcast) and download it automatically — runs against your own logged-in NotebookLM, no API keys.",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "notebooklm-podcast": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "postinstall-help": "echo \"Next: npx playwright install chromium\""
+  },
+  "keywords": [
+    "notebooklm",
+    "podcast",
+    "audio-overview",
+    "playwright",
+    "automation",
+    "google",
+    "ai"
+  ],
+  "homepage": "https://goldenmaplegroup.com",
+  "license": "MIT",
+  "author": "Golden Maple Group (https://goldenmaplegroup.com)",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
